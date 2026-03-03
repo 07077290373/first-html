@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="8.5in" height="11in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 8500 11000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <font id="FontID0" horiz-adv-x="713" font-variant="normal" style="fill-rule:nonzero" font-weight="400">
+	<font-face 
+		font-family="Swis721 Hv BT">
+		<font-face-src>
+			<font-face-name name="Swis721 Hv BT Heavy"/>
+		</font-face-src>
+	</font-face>
+   <missing-glyph><path d="M0 0z"/></missing-glyph>
+   <glyph unicode="Q" horiz-adv-x="803" d="M469.491 145.174l-73.6597 78.1549 86.9921 83.0077 70.1862 -74.3493c7.15143,18.3383 12.6683,38.0048 16.3206,58.8461 3.83112,20.9946 5.67006,43.496 5.67006,67.1724 0,73.5065 -14.9925,130.003 -44.8242,169.157 -30.0105,39.1796 -73.1745,58.8461 -129.339,58.8461 -55.679,0 -98.3322,-19.5132 -128.164,-58.514 -29.8317,-39.1541 -44.6709,-95.3184 -44.6709,-168.493 0,-73.1745 14.8392,-129.339 44.3389,-168.493 29.6529,-39.0008 72.4849,-58.514 128.496,-58.514 13.0003,0 25.1577,1.17488 36.8299,3.49909 11.4934,2.17097 22.1694,5.51682 31.8239,9.67997zm117.335 -121.166c-27.1499,-14.686 -55.8322,-25.6685 -86.1492,-32.9987 -30.5213,-7.33022 -63.188,-11.0081 -98.0002,-11.0081 -111.179,0 -199.346,33.9948 -264.348,102.01 -64.8226,68.1429 -97.3361,160.499 -97.3361,276.99 0,116.824 32.3347,209.333 96.8508,277.169 64.6438,67.8364 152.325,101.831 262.994,101.831 111,0 198.989,-33.9948 264.322,-101.831 65.1802,-67.8364 97.8469,-159.834 97.8469,-276.173 0,-54.3253 -6.99819,-103.159 -20.9946,-146.502 -13.8431,-43.3172 -34.5057,-80.6579 -61.8343,-112.329l77.8229 -82.1648 -86.1748 -83.0077 -84.9999 88.0137z"/>
+   <glyph unicode="i" horiz-adv-x="294" d="M60.9915 579.011l0 139.989 173.014 0 0 -139.989 -173.014 0zm0 -579.011l0 530.994 173.014 0 0 -530.994 -173.014 0z"/>
+   <glyph unicode="l" horiz-adv-x="294" d="M59.9954 0l0 719 174.01 0 0 -719 -174.01 0z"/>
+   <glyph unicode="u" horiz-adv-x="625" d="M564.989 530.994l0 -530.994 -170.153 0 0 73.1745c-20.8413,-29.4997 -44.3389,-51.3371 -70.4927,-65.1802 -26.1793,-13.9964 -56.3431,-20.9946 -90.5167,-20.9946 -58.6673,0 -102.827,14.9925 -132.327,45.1562 -29.6784,30.0105 -44.4921,74.6814 -44.4921,133.834l0 365.004 173.984 0 0 -297.168c0,-43.6493 5.51682,-73.6597 16.3461,-90.1591 10.8293,-16.4994 29.8317,-24.6724 56.8283,-24.6724 30.1637,0 52.3332,10.012 66.1763,30.0105 13.8176,20.1517 20.6625,52.8184 20.6625,98.0002l0 283.988 173.984 0z"/>
+  </font>
+  <style type="text/css">
+   <![CDATA[
+    @font-face { font-family:"Swis721 Hv BT";font-variant:normal;font-weight:normal;src:url("#FontID0") format(svg)}
+    .fil0 {fill:#00A3E4}
+    .fnt0 {font-weight:normal;font-size:154.15px;font-family:'Swis721 Hv BT'}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2496130694240">
+   <text x="4152.86" y="5555.44"  class="fil0 fnt0">Quill</text>
+   <image transform="matrix(1.06993 0.830847 -0.830847 1.06993 4113.04 5405.3)" x="0" y="0" width="52.73" height="136.08" xlink:href="quill logo_Images\quill logo_ImgID1.jpg"/>
+  </g>
+ </g>
+</svg>
